@@ -22,7 +22,7 @@ To make things even more complex, the natural sun light including atmospheric ef
 
 Currently, there are very few software/firmware implementations that correctly compute the amounts of all five channels to get the correct light color, while keeping a good CRI. Most implementations don't even try to do it at all, and just mix the two whites.
 
-[[https://github.com/lenaschimmel/bestelampe/blob/main/assets/cie-diagram-1.jpg.png|alt=Diagram with the points and curves described above]]
+[[https://github.com/lenaschimmel/bestelampe/blob/main/assets/cie-diagram-1.jpg|alt=Diagram with the points and curves described above]]
 
 ## The sixth channel
 I'm planning to use the sixth channel for Amber light. Why Amber? And why not mix it from the five other channels?
