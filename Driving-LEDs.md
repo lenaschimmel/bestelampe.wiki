@@ -63,3 +63,16 @@ So now I'm back to generating the PWM signal with the ESP32, and using a high-po
 The chosen brightness may not always be fully proportional / linear to the actual brightness, so the result of mixing of multiple color channels may have color shifts if this is not compensated for.
 
 But even when a single color channel is driven, some LEDs tend to change their color slightly. This effect is stronger for analog dimming and weaker for PWM dimming. So the testing rig shall also measure the emitted color.
+
+## Why all this complexity?
+Using CCD instead of series resistors is more efficient - but does that justify the added complexity?
+
+There's another reason, which is not as directly related as the efficiency:
+
+For some applications it's important to control the direction and scattering of the emitted light very precisely. The best available methods to do this use reflectors and/or lenses, which require that the light comes from a single point, or at least from a very small area or volume (up to about 15mm x 15mm).
+
+If I want to emit several 1000 Lumen from such small areas, and control the color and spectrum by combining many different LED color channels, I cannot afford to use 5 to 8 LEDs per channel. With high-power LEDs, I can get the needed brightness with 1 to 3 LEDs per channel, but then the approach with series resistors becomes **very** inefficient, up to the point of not being viable.
+
+So in the end it's either - or:
+ - get the CCD approach working
+ - no precise control of the light direction and scattering
