@@ -14,13 +14,13 @@ While this driving scheme works quite well, it has two major disadvantages:
 Also, this driving scheme cannot adapt to changing circumstances. For example, LEDs which change their forward voltage when their temperature changes, and when aging. If the power supply would change its voltage, it would not compensate for that as well.
 
 ## Constant current driver
-A "constant current driver" is a circuit that is tuned to provide a specific current. You can then hook up one or more LEDs in series, and the circuit keeps the current constant, somewhat independent of the number and type of LEDS, their age and temperature, and the input voltage from the power supply. This circuit does not need a series resistor to limit the current (technically, there is a resistor in series that is involved in regulating the current, typically called `R_sense`. It has a **very** low resistance and wastes practically no power). 
+A "constant current driver" is a circuit that is tuned to provide a specific current. From here on, it will be shortened as CCD (not to be confused with a "Charge-Coupled Device").  You can then hook up one or more LEDs in series, and the circuit keeps the current constant, somewhat independent of the number and type of LEDS, their age and temperature, and the input voltage from the power supply. A CCD does not need a series resistor to limit the current (technically, there is a resistor in series that is involved in regulating the current, typically called `R_sense`. It has a **very** low resistance and wastes practically no power). 
 
-When it is operated within certain parameters, it's also much more efficient than the first approach.
+When it is operated within certain parameters, a CCD is also much more efficient than the first approach.
 
-But how do you change the brightness when the circuit is designed to keep the current always constant?
+But how do you change the brightness when the CCD is designed to keep the current always constant?
 
-There may be some constant current drivers which make that impossible. But most of them will offer one or more ways to influence the (average) current:
+There may be some CCDs which make that impossible. But most of them will offer one or more ways to influence the (average) current:
 - analog dimming
   - controlled by analog voltage
   - controlled by PWM input
@@ -31,4 +31,35 @@ There may be some constant current drivers which make that impossible. But most 
 
 Here, analog dimming means: adjusting the current, and PWM dimming means: switching the output on and off, while keeping the current constant as long as it is switched on.
 
-While it is possible to create a "constant current driver" circuit from a lot of basic components (like transistors), it's usually centered around an IC that handles many of the complex tasks, and only needs some passive components to work. There are dozens or hundreds of different ICs, but it's hard to find the right one...
+While it is possible to create a CCD circuit from a lot of basic components (like transistors), it's usually centered around a CCD-IC that handles many of the complex tasks, and only needs some passive components to work. There are dozens or hundreds of different CCD-ICs.
+
+To make things **very confusing**, all those ICs use PWM internally to control the current, with very high switching frequencies (usually several MHz). Those that offer externally controlled PWM have actually two **nested** PWM controls, and the externally controlled supports much lower frequencies (usually some kHz, but some ICs go as low as 200 Hz). PWM parameters are not only defined by the frequency - there are minimums and maximums for the on time, the off time, the duty cycle... and when a datasheet has a value for those, it *never* explicitly states if it applies to the internal or the external PWM.
+
+In general, it's hard to find the right CCD...
+
+- some can generate a PWM signal on their own, controlled via a digital protocol
+- some have 12, 16 or even 48 channels
+- some can handle currents up to 1.5A per channel
+- some can dim smoothly until the LEDs emit almost no light
+- some can handle high (external) PWM frequencies
+- some can combine analog and PWM dimming (and many can do both, but *not both at the same time*!)
+
+### Single stage CCD with integrated PWM generation
+So I've basically given up finding a CCD that can all it needs to do, because each one can either generate a PWM signal, but only drive about 30mA to 200mA, or it can drive higher currents but needs an externally generated PWM signal.
+
+### Two-stage CCD
+I've also given up the two-stage approach:
+ - a weak CCD to generate up to 16 PWM signals (e.g. Texas Instruments TLC59711)
+ - several strong CCDs (at least one per channel) which amplify the PWM signal and drive LEDs with higher currents (e.g. Texas Instruments TPS92200)
+
+It's less-than-trivial because the first stage has no digital logic output - instead there are two terminals that may oscillate between arbitrary voltages and need to be logic-converted first.
+
+Also, the second stage is usually very picky about the timing of the PWM signal it accepts (especially for duty cycles below 10% or above 90%), and the first stage is very inflexible and does not output what is needed.
+
+### ESP-driven PWM with CCD
+So now I'm back to generating the PWM signal with the ESP32, and using a high-power CCD with PWM input. Finding the right timings for every needed duty cycle is still hard: it depends on many circumstances and the datasheets are not really helping. But I'm working on a test rig that automatically applies various combinations of on- and off-times and measures the light output, to find the actual working range of the CCD, and also measure the efficiency for each configuration.
+
+## Color correction
+The chosen brightness may not always be fully proportional / linear to the actual brightness, so the result of mixing of multiple color channels may have color shifts if this is not compensated for.
+
+But even when a single color channel is driven, some LEDs tend to change their color slightly. This effect is stronger for analog dimming and weaker for PWM dimming. So the testing rig shall also measure the emitted color.
