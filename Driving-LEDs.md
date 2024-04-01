@@ -64,6 +64,17 @@ The chosen brightness may not always be fully proportional / linear to the actua
 
 But even when a single color channel is driven, some LEDs tend to change their color slightly. This effect is stronger for analog dimming and weaker for PWM dimming. So the testing rig shall also measure the emitted color.
 
+## Addressable / digitally controllable LEDs
+These are addressable chips that are connected in series and then controlled individually. They come in two flavors:
+ - bare control ICs, so you attach 3 or 4 LEDs to each IC
+ - integrated with the LEDs, so you have a single package that contains both the logic and 3 or 4 LEDs with different color
+
+They all have in common that they offer only 256 levels of dimming. Most (but not all) also have very low PWM frequencies that cause noticeable flickering. It's also hard / impossible to get the integrated ones with specific color temperatures, hues or CRI values.
+
+I did not (yet) find anything about their efficiency, and I'm unsure if they use series resistors or CCD to control the current at 100% dimming.
+
+All in all, these LEDs do not solve my needs.
+
 ## Why all this complexity?
 Using CCD instead of series resistors is more efficient - but does that justify the added complexity?
 
