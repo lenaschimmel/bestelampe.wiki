@@ -1,0 +1,35 @@
+Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
+
+## 2024-04-04 - LED Module C v1.0 arrived
+I ordered those boards 10 days ago and they already arrived. Looking very nice, the LEDiL connector fits and the lenses/reflectors also fit (but are extremely close to the pin headers).
+
+With these boards I will finally be able to test the CREE XLamp LEDs, and with them, the [Constant Current Driver(s)](https://github.com/lenaschimmel/bestelampe/wiki/Driving-LEDs#constant-current-driver).
+
+I will try to reflow-solder the boards using the [OpenReflow](https://hackaday.io/project/178336-open-reflow) hot plate, that also arrived today. But I don't have a dedicated controller board for it, and will try to drive it directly from an adjustable power source.
+
+## 2024-04-02 - LED Module A v1.0 finally there
+The LED Module A v1.0 finally arrived, six weeks after ordering. As described in #2, my placement of the connector was very unfortunate, and I need to make a small adapter if I want to use them in the exiting enclosure. I already started designing it, and it will also help to bridge the small differences in pin assignment between different LED Modules and different Main Modules.
+
+## 2024-04-01 - Testing the CCD
+Finally made an automated testing rig for the TPS92200D1EVM evaluation board. With this, I can test if / how the constant current drive handles the PWM signal it is feeding me.
+
+First results: it's much more complicated than I thought, and the official documentation does not describe it well. I think I could work with this driver, but it would need significant effort in the software to do it correctly. Also, I can't use most external PWM generators with this, because I need to set the exact timings / frequencies and vary them from about 50 Hz for extremely dim light, through 1000 Hz for medium brightness and can only use the desired 3000 Hz above 50% brightness.
+
+## 2024-03-26 - Lenses!
+Recently I ordered an assortment of reflectors and lenses from LEDiL, and they arrived today. I will need the LED Module C to test them, which I ordered yesterday. I might try to test it with a larger LED, or using try to connect the new, small LEDs without the board, but I guess this just won't work.
+
+The lenses look great, and I start to understand why they aren't cheaper. I couldn't make something link this at home, and I doubt that I can get something similar with professional rapid prototyping either.
+
+## 2024-03-21 - Just a quick design... may be not so quick...
+I started designing LED Module C. This is going to be interesting. I try to put 25 very small high-power LEDs into a circle of just 2cm diameter, so that they can all shine through a single lens. This will definitely need more than 2 PCB layers, and the thermal management is going to be... interesting.
+
+## 2024-03-19 - Reflector works very well and very bad at the same time
+Today I tested one of the reflectors that I 3d-printed days or weeks ago. It works exceptionally well for the light that is actually reflected, but like every full parabolic reflector, a lot of light just comes out of the LED and goes off without ever having the chance to be reflected.
+
+I will likely need lenses instead of reflectors, or need to test half-bowl reflector designs. My first 2d-simulations of a half-bowl reflector looks promising though.
+
+## 2024-03-16 - Hacking at a hack space
+Met some interesting / interested hackers in Münster's WarpZone. Together we could fix some minor soldering issues on my LED Module A2 prototype that I reflow-soldered in an old kitchen pan on my inductive stove. Also made progress on the software and got a lot of new ideas and feedback.
+
+## 2024-03-12 - First LED Module arrived!
+The PCBs for LED Module A2 arrived, which I ordered **after** Module A, but because I did not order the Assembly, I already expected them to be here earlier. I hand-placed about 150 SMD components and tested a very hacky soldering process with sand in a pan. It worked very well, though the sand was very dirty and the dirt got burned up and filled the appartment with smelly stuff. Can't recommend, won't do it again.
