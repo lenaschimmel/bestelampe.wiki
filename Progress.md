@@ -5,7 +5,11 @@ I ordered those boards 10 days ago and they already arrived. Looking very nice, 
 
 With these boards I will finally be able to test the CREE XLamp LEDs, and with them, the [Constant Current Driver(s)](https://github.com/lenaschimmel/bestelampe/wiki/Driving-LEDs#constant-current-driver).
 
-I will try to reflow-solder the boards using the [OpenReflow](https://hackaday.io/project/178336-open-reflow) hot plate, that also arrived today. But I don't have a dedicated controller board for it, and will try to drive it directly from an adjustable power source.
+I tried to reflow-solder the boards using the [OpenReflow](https://hackaday.io/project/178336-open-reflow) hot plate, that also arrived today. I don't have a dedicated controller board for it, not even an adjustable power source. My computations showed that a constant 12V drive could be exactly right, so I tried an old PC power supply and it worked perfectly! That's great, now I can reliably reflow-solder at home.
+
+The LED Board C works very well, the colors of the XLamp Element G LEDs are nice, and the color mixing ranges from "wtf" to "99% perfect" depending on which lens I use. Ordering 10 different ones was a good idea!
+
+I could only test with 3W power until now, because I did not adjust the driver board, and because I don't have the heat sink yet. But 3W without heat sink stays very cool, so 15W with heat sink will be no problem as well.
 
 ## 2024-04-02 - LED Module A v1.0 finally there
 The LED Module A v1.0 finally arrived, six weeks after ordering. As described in #2, my placement of the connector was very unfortunate, and I need to make a small adapter if I want to use them in the exiting enclosure. I already started designing it, and it will also help to bridge the small differences in pin assignment between different LED Modules and different Main Modules.
