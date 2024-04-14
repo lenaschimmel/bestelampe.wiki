@@ -1,5 +1,19 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-04-14 - First LED Driver Module
+During the last days, I designed [LED Driver Module A](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/driver/Driver%20Module%20A), based on the A6211 Constant-Current-Driver IC. This has been the hardest part of the development until now, because choosing analog components that need to handle high power under non-trivial circumstances is new to me.
+
+I might need to derive improved versions of this if I made a mistake, and/or I might create more modules like this to test other constant current drivers. The plan is to use the same form factor and pin layout, so that the driver modules are drop-in replacements of each other.
+
+The driver module and the adaptor were ordered today and should arrive in about 8 to 10 days.
+
+## 2024-04-13 - LED Module A is working
+The first LED Module that I ordered 8 weeks ago arrived 2 weeks ago, and only now I found some time to test it quickly. Attached to the first prototype lamp, every color channel lights up when it should.
+
+As I said before, it does not fit into the enclosure. I designed an [adaptor](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_A_Adaptor), that should not only make it fit physically, but also allows a smooth transition from the old pin assignment to the newer one, which is partly implemented on the A2 board and will be fully done on the next version of the main module. The configuration via solder bridges needs some more documentation though.
+
+The adapter has required a surprisingly large design effort. It only routes a few signals, but due to size constraints it needed four layers and I nearly switched to 6 layers.
+
 ## 2024-04-07 - Color Mixing and MIDI control
 I've attached the TLC59711 (twelve channel LED controller, but with very low power) to the LED Module C to test the mixing of 10 different LED colors. To make it easier to adjust the colors, I wrote a small adapter program, so that I can use 12 Knobs of an Arturia MiniLAB Mk II to directly control the color channels.
 
