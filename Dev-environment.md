@@ -47,7 +47,7 @@ The current config can be looked up directly in this repo. At the point of writi
          * too much relevant content to quote inline
 
 Contents of `config.toml`:
-```
+```toml
 [build]
 target = "riscv32imac-esp-espidf"
 
