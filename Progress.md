@@ -1,6 +1,11 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
-## 2024-04-15
+## 2024-04-17 - Ordering parts again
+I ordered a little over 500 parts for various hardware tasks - assembly of the first Driver Modules, adapting the LED Modules A and A2 to be driven without series resistor, alternative presence sensors, etc.
+
+But the PCBs will not arrive before the weekend, so I will use the coming days for theoretical work: cost and efficiency calculations, compare the existing design options and the new ones from two days ago, maybe first light simulations with [LuxCoreRenderer](https://luxcorerender.org/)...
+
+## 2024-04-15 - Software, concept and parts sourcing
 Fixed the configuration of the software, so that it compiles again. It involved changes to versioned files as well as files outside the repo on my computer. This time I documented it in the Wiki in case it breaks again.
 
 Also had a very constructive discussion about design near-future decisions. It turns out that it's not either "diffuse light by many mid-power LEDs with simple MOSFETs and series resistors" or "directed light by a few high-power LEDs with CCD". There are many in-between solutions that might also make sense.
