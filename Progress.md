@@ -5,6 +5,8 @@ I ordered a little over 500 parts for various hardware tasks - assembly of the f
 
 But the PCBs will not arrive before the weekend, so I will use the coming days for theoretical work: cost and efficiency calculations, compare the existing design options and the new ones from two days ago, maybe first light simulations with [LuxCoreRenderer](https://luxcorerender.org/)...
 
+Regarding efficiency calculations... my first back-of-the-envelope calculations show that hardware cost is minimal compared to the electricity that is used. It will almost always pay off to invest in improved efficiency. More on that later...
+
 ## 2024-04-15 - Software, concept and parts sourcing
 Fixed the configuration of the software, so that it compiles again. It involved changes to versioned files as well as files outside the repo on my computer. This time I documented it in the Wiki in case it breaks again.
 
