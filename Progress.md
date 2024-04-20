@@ -7,6 +7,8 @@ I only tested this with a monochrome LED strip yet, and I guess for actual color
 
 In any case, this could become a *very* elegant solution to light a linear area like a straight footway.
 
+Oh, and I also bought some Musou Black to eliminate unwanted reflections and scattering. It's very black, though not nearly as black as I thought it might be. But it will be fine: it's absolutely matte, so no matter if it absorbs 97% or 99.4% of the light, there is 0% glossy reflection.
+
 ## 2024-04-17 - Ordering parts again
 I ordered a little over 500 parts for various hardware tasks - assembly of the first Driver Modules, adapting the LED Modules A and A2 to be driven without series resistor, alternative presence sensors, etc.
 
