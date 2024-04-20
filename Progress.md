@@ -1,5 +1,12 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-04-19 - Linear lights FTW
+I made a quick prototype to confirm an important idea: if you have a linear light source, it's easy to make a reflector that projects is as a thin line, keeping it focused in one direction and blurring it in the other. This should make it easy to mix colors from individual LEDs on that line.
+
+I only tested this with a monochrome LED strip yet, and I guess for actual color mixing I will need to add some more diffusion or scattering, either before or after the reflector.
+
+In any case, this could become a *very* elegant solution to light a linear area like a straight footway.
+
 ## 2024-04-17 - Ordering parts again
 I ordered a little over 500 parts for various hardware tasks - assembly of the first Driver Modules, adapting the LED Modules A and A2 to be driven without series resistor, alternative presence sensors, etc.
 
