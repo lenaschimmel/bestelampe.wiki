@@ -1,5 +1,17 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-04-23 - Parts and PCB arrive early and work great
+The PCBs for Driver Module A arrived today, four days earlier than announced! And the parts also arrived. I assembled the first one and just tested it. It works great, better than the 60€ evaluation board that I bought earlier. Even though my board is 8 times smaller, at least 10 times less expensive, and this was my first try ever :D
+
+Computing the perfect values in advance is extremely hard, so I want to build and test multiple variants:
+ - four different inductor values from 10µH to 33µH (tested with 10µH today, other parts are here)
+ - four different maximum currents from 1A to 3A (tested with 1.5A today, other parts are here)
+ - different switching frequencies (tested with 1 MHz today, need to order resistors)
+
+For a given board, my test setup currently goes through more than 400 combinations of duty cycles and PWM frequencies and measures the emitted brightness. I will soon be able to measure the power consumtion, LED temperature and driver board temperature as well.
+
+When I have those detailed measurements, I can select the perfect driver configuration for each color channel, and calculate the resulting material cost, power consumption and brightness.
+
 ## 2024-04-19 - Linear lights FTW
 I made a quick prototype to confirm an important idea: if you have a linear light source, it's easy to make a reflector that projects is as a thin line, keeping it focused in one direction and blurring it in the other. This should make it easy to mix colors from individual LEDs on that line.
 
