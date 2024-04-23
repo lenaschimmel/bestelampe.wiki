@@ -1,6 +1,9 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
-## 2024-04-23 - Parts and PCB arrive early and work great
+## 2024-04-23 - Measurements mostly working
+I got the INA219 power sensor working, but have some problems with the TMP1075 temperature sensor. On the other hand, neither the LEDs (with heatsink) nor the driver board (without heatsink) get warm, so that's ok. My current bottleneck is the 15W power supply, because both the driver board and the 3 LEDs can take more than that.
+
+## 2024-04-22 - Parts and PCB arrive early and work great
 The PCBs for Driver Module A arrived today, four days earlier than announced! And the parts also arrived. I assembled the first one and just tested it. It works great, better than the 60€ evaluation board that I bought earlier. Even though my board is 8 times smaller, at least 10 times less expensive, and this was my first try ever :D
 
 Computing the perfect values in advance is extremely hard, so I want to build and test multiple variants:
