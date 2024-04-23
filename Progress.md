@@ -7,6 +7,7 @@ Computing the perfect values in advance is extremely hard, so I want to build an
  - four different inductor values from 10µH to 33µH (tested with 10µH today, other parts are here)
  - four different maximum currents from 1A to 3A (tested with 1.5A today, other parts are here)
  - different switching frequencies (tested with 1 MHz today, need to order resistors)
+I _only_ have 20 boards now, so I can't build every possible combination. Or I need to exchange some parts on the boards between tests.
 
 For a given board, my test setup currently goes through more than 400 combinations of duty cycles and PWM frequencies and measures the emitted brightness. I will soon be able to measure the power consumtion, LED temperature and driver board temperature as well.
 
