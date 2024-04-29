@@ -1,6 +1,6 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
-## 2024-04-29 - Results from efficiency measurements are in
+## 2024-04-28 - Results from efficiency measurements are in
 After more than 40.000 measurements with two different driver modules, two led modules, varying count of LEDs and almost any other parameter that can be changed, there are two interesting results:
  - Driving 3 high power LEDs in series at 12V with an oversized inductor (33mH instead of the 10mH recommended by the data sheet) gives the best results compared to any other driver.
  - But a simple series resistor is more efficient than the constant current driver in many cases.
