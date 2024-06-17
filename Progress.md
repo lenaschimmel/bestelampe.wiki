@@ -7,7 +7,7 @@ Controlling 10 LEDs with just 6 LEDC-PWM-channels is tricky, but should be manag
 
 Overcoming those hardware and software problems took the whole weekend, but is the ground work to finally test the reflectors, which will be pivotal for the first production run of the besteLampe later on.
 
-## 2024-05-12 - Bye bye, TLC59711
+## 2024-06-12 - Bye bye, TLC59711
 Not really sick anymore, but still very few energy to work on this project :( Anyway...
 
 Today I got an oscilloscope (and also a thermal imaging camera). With it, I could get better insights into the PWM/CCD chip that is used on Module D. Even without the specific circumstances of being on that module,the chip creates a mostly rectangular wave that can be used as a digital PWM signal - except when it doesn't. In edge cases (like very low duty cycles), the signal breaks in complex ways that are ok for directly driving an LED, but unacceptaple for amplification with a MOSFET.
