@@ -1,5 +1,12 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-06-16 - Using the Board without the TLC59711
+To test some reflectors and diffusors, I need working LEDs in a line like  on [LED Module D](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_D). As said before, most of the circuitry is rubbish, but doing it without the Module D would be impossible. The parts and pads are much so small to hand-solder wires to them, and the thermal load cannot be handled without the optimized copper layers. I managed to separate the good parts of the PCB with a sharp knife and hook it up to the PWM channels of the ESP32-C6, bypassing the TLC59711.
+
+Controlling 10 LEDs with just 6 LEDC-PWM-channels is tricky, but should be manageable. At the moment, it is ridiculously hard and my workaround is among the worst code things I've ever written, but when the next version of `esp-idf-hal` ships with [this PR](https://github.com/esp-rs/esp-idf-hal/pull/399), it should become much easier.
+
+Overcoming those hardware and software problems took the whole weekend, but is the ground work to finally test the reflectors, which will be pivotal for the first production run of the besteLampe later on.
+
 ## 2024-05-12 - Bye bye, TLC59711
 Not really sick anymore, but still very few energy to work on this project :( Anyway...
 
