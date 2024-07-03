@@ -1,5 +1,14 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-07-01 - Successful reflector test, new Board(s) ordered
+With the modded Module D it was finally possible to test the reflector prototype from [2.5 month ago](#2024-04-19---linear-lights-ftw). The overall light distribution is very nice: very focused in one direction, and full 180° in the other direction. 
+
+The surface of my first reflector was somewhat uneven, which resulted in caustic lines around the borders, which were aligned differently for each LED color. This makes the small shortcomings of the color mixing overly visible. To fix this, I tested a structured diffusor sheet, but it altered the overall distribution a but too much. Fun fact: the diffusor came with a protective film, which can also be used as a diffusor, and works even better.
+
+I produced a new version of the reflector with a smoother surface, by applying the plastic reflector foil to a [thin stainless steel sheet](https://jlcpcb.com/blog/413-how-to-choose-a-smt-stencil) that bends nicely, and glued this to the 3d-printed half-bowl. Together with a new adjustable fixture for the PCB, I could optimize the light distribution and color mixing a lot more.
+
+So even though module D was a real pita for multiple months, the concept worked out and the effort payed off in the end! With this gained confidence, I modified the schematic and PCB layout enough to justify a new letter: LED Module E. I already ordered a bunch of those, together with an adaptor board to make it easier to connect it to an ESP.
+
 ## 2024-06-16 - Using the Board without the TLC59711
 To test some reflectors and diffusors, I need working LEDs in a line like  on [LED Module D](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_D). As said before, most of the circuitry is rubbish, but doing it without the Module D would be impossible. The parts and pads are much so small to hand-solder wires to them, and the thermal load cannot be handled without the optimized copper layers. I managed to separate the good parts of the PCB with a sharp knife and hook it up to the PWM channels of the ESP32-C6, bypassing the TLC59711.
 
