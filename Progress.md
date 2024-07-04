@@ -11,6 +11,8 @@ Hey, it's easier to add them to this wiki page:
 
 ![LED Module E Adaptor](https://github.com/lenaschimmel/bestelampe/assets/1325019/579bc3bd-44e6-418c-a478-f9d2c93e5487)
 
+PS: I just uploaded an improved E Adaptor v1.1 with better GND return path. The ones in v1.0 were pretty bad, I guess. In other news, the production of the v1.0 adaptor was just completed 30 minuted ago 🙃 
+
 ## 2024-07-01 - Successful reflector test, new Board(s) ordered
 With the modded Module D it was finally possible to test the reflector prototype from [2.5 month ago](#2024-04-19---linear-lights-ftw). The overall light distribution is very nice: very focused in one direction, and full 180° in the other direction. 
 
