@@ -1,5 +1,16 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-07-04 - Uploaded PCBs and updated READMEs
+The PCB files for [Module E](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E) and it's [adaptor](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E_Adaptor) are now in the repository, along with updated README files.
+
+The README texts could definitely need a few pictures, but I'm too sleepy to properly add them to the repo now.
+
+Hey, it's easier to add them to this wiki page:
+
+![LED Module E](https://github.com/lenaschimmel/bestelampe/assets/1325019/5b4bc2a5-3991-4269-825b-6e15bcb47df3)
+
+![LED Module E Adaptor](https://github.com/lenaschimmel/bestelampe/assets/1325019/579bc3bd-44e6-418c-a478-f9d2c93e5487)
+
 ## 2024-07-01 - Successful reflector test, new Board(s) ordered
 With the modded Module D it was finally possible to test the reflector prototype from [2.5 month ago](#2024-04-19---linear-lights-ftw). The overall light distribution is very nice: very focused in one direction, and full 180° in the other direction. 
 
