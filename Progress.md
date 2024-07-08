@@ -1,9 +1,18 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
 ## 2024-07-08 - Reflector simulations and IES light profiles working
+Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
+
+## 2024-07-08 - Reflector simulations and IES light profiles working
 In the past weeks, I've had some issues getting LuxCoreRender to work, though it was actually very easy in the end. LuxCoreRender is a physically correct renderer which can accurately simulate caustics, which is needed to simulate light fixtures.
 
-Finally I could set up a simulation of LED Module D/E in Blender and...
+Finally I could set up a simulation of LED Module D/E and my first reflector in Blender. I could (qualitatively) compare the result to the real-world test of the hardware, and it looks very similar.
+
+In the simulation, the lamp sits in the center of a half-sphere and iluminates its inside. A special camera (which could not be built in rehl live) takes a warp-free HDR image of the half-sphere which is saved to an EXR image file.
+
+Looking for a tool that converts EXR images to IES light profiles, I found no solution. Only some others who had asked the same, and got answers like "such a tool does not exist, and cannot exist, because IES profiles are very complex."
+
+Turns out: they aren't. I coded a simple tool in Rust that does the conversion just fine. With this, I can put the lamp - or hundreds of them - into a larger scene and render it *without LuxCoreRender* and *without the computational overhead of the caustics within the reflectors and diffusors* but with practically the same result. That's needed to validate the overall lighting of larger building complexes, where the illuminated areas of multiple lamps overlap.
 
 ## 2024-07-04 - Uploaded PCBs and updated READMEs
 The PCB files for [Module E](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E) and it's [adaptor](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E_Adaptor) are now in the repository, along with updated README files.
