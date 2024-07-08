@@ -1,5 +1,10 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-07-08 - Reflector simulations and IES light profiles working
+In the past weeks, I've had some issues getting LuxCoreRender to work, though it was actually very easy in the end. LuxCoreRender is a physically correct renderer which can accurately simulate caustics, which is needed to simulate light fixtures.
+
+Finally I could set up a simulation of LED Module D/E in Blender and...
+
 ## 2024-07-04 - Uploaded PCBs and updated READMEs
 The PCB files for [Module E](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E) and it's [adaptor](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/ledmodule/LED_Module_E_Adaptor) are now in the repository, along with updated README files.
 
