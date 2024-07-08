@@ -1,9 +1,6 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
 ## 2024-07-08 - Reflector simulations and IES light profiles working
-Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
-
-## 2024-07-08 - Reflector simulations and IES light profiles working
 In the past weeks, I've had some issues getting LuxCoreRender to work, though it was actually very easy in the end. LuxCoreRender is a physically correct renderer which can accurately simulate caustics, which is needed to simulate light fixtures.
 
 Finally I could set up a simulation of LED Module D/E and my first reflector in Blender. I could (qualitatively) compare the result to the real-world test of the hardware, and it looks very similar.
