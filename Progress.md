@@ -1,5 +1,15 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-07-21 - Testing LED Module E
+I couldn't test a lot during this weekend, because temperatures in my "lab" were between 32°C and 34°C. Anyway, I managed to solder one of the boards, which is much easier than Module D because I used larger SMD resistors.
+
+I could also do a little bit of testing. First, it turns out that the thermal pad of the temperature sensor TMP1075 is internally connected to ground, which is not documented in the datasheet. I had connected the thermal pad to V_LED on the PCB, which means that I would need to electrically insulate the thermal pad to make it usable. I'm not sure if this is possible without ordering new PCBs.
+
+I had to cancel my tests due to the overall heat in the room and will continue after the weather changes...
+
+## 2024-07-19 - LED Module E finally arrived
+There was an error with customs processing, which delayed the delivery by two weeks. But now the modules finally arrived!
+
 ## 2024-07-08 - Reflector simulations and IES light profiles working
 In the past weeks, I've had some issues getting LuxCoreRender to work, though it was actually very easy in the end. LuxCoreRender is a physically correct renderer which can accurately simulate caustics, which is needed to simulate light fixtures.
 
