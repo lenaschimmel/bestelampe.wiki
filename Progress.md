@@ -1,5 +1,16 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-07-22 - More hardware testing
+The day before, I didn't get out any light from the single LED I had soldered on. After some more experiments, I'm very sure that there is no design error in the PCB, just an assembly problem. It looks as if some LEDs have too little solder and don't make contact at all, one might have too much so there's something shorted, but the rest works just fine.
+
+It's hard to get the right amount of solder onto the LED pads on the first try, and it's even harder to fix it afterwards, when I can't use the stencil and have to do it free-handed. The thermal pad is 1.27mm by 1.4mm which might seem small, but actually has 10 times the surface of the electrical pads (and for the stencil openings, it's even 16.7 times bigger).
+
+I got a hint on how to fix the temperature sensor issue from yesterday, but I'll need to get some kapton tape for that.
+
+My first impression of the thermal conductivity: it seems quite good, but having the temperature sensor working would be a huge help to actually verify that.
+
+And in other news, I started another CAD / light simulation experiment, to quickly iterate on diffusor lenses virtually, but using a model format that is also suited for CNC or SLS manufacturing. My actual model is total crap right now, but the workflow is going in the right direction.
+
 ## 2024-07-21 - Testing LED Module E
 I couldn't test a lot during this weekend, because temperatures in my "lab" were between 32°C and 34°C. Anyway, I managed to solder one of the boards, which is much easier than Module D because I used larger SMD resistors.
 
