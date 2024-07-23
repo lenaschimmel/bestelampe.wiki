@@ -3,7 +3,7 @@ Here I try to document how the project is going along, because not everything th
 ## 2024-07-22 - More hardware testing
 The day before, I didn't get out any light from the single LED I had soldered on. After some more experiments, I'm very sure that there is no design error in the PCB, just an assembly problem. It looks as if some LEDs have too little solder and don't make contact at all, one might have too much so there's something shorted, but the rest works just fine.
 
-It's hard to get the right amount of solder onto the LED pads on the first try, and it's even harder to fix it afterwards, when I can't use the stencil and have to do it free-handed. The thermal pad is 1.27mm by 1.4mm which might seem small, but actually has 10 times the surface of the electrical pads (and for the stencil openings, it's even 16.7 times bigger).
+It's hard to get the right amount of solder onto the LED pads on the first try, and it's even harder to fix it afterwards, when I can't use the stencil and have to do it free-handed. The thermal pad is 1.27mm by 1.4mm which might seem small, but actually has 10 times the surface of the electrical pads (and for the stencil openings, it's even 16.7 times bigger). I managed to do this correctly on LED Module D, and this is the single part of the design that has not changed at all in Module E, so it has to be ok.
 
 I got a hint on how to fix the temperature sensor issue from yesterday, but I'll need to get some kapton tape for that.
 
