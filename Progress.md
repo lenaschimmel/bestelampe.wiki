@@ -1,5 +1,25 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-09-23 - Busy days and weeks
+There have not been many updates to the PCBs and software for a while, as I have been working on the enclosure of the ABL (outdoor version of the lamp). In the past week, enclosure and PCBs have been refined in close alignment, to make sure that everything fits.
+
+The design now consists of three major PCBs: power, controller and LED. There are two more PCBs without components on them that just act as connectors (one rigid, one flexible).
+
+This basically separates the lamp into two big modules: Wall mount including 230 AC connections and transformation, and all the rest that runs at 5V DC.
+
+To keep moving forward quickly, I currently need to work with a lot of file formats that are not ideal for open source / git version control. I'll need to take some time to convert / recreate those into open formats later. So there's a lot happening behind the scenes that will not (yet) be visible in this git repository.
+
+The five PCBs are now 99% ready for ordering the next prototypes (already in my shopping cart, but need a final check before ordering). The design of most mechanical parts is between 60% and 90% done.
+
+So here's a look inside the current CAD model with all PCBs exposed, but many mechanical parts hidden:
+![Screenshot of CAD](https://github.com/user-attachments/assets/66fe1e26-a3ae-4985-bbe5-046678c9353a)
+
+Talking prices:
+
+Custom PCBs including parts and assembly will be around 50€ total per lamp. This does not yet include taxes, customs and shipping, but also does not account for the complete bulk discount (I'm currently doing orders for 5 to 10 items each, and I can see how prices go down when ordering 30 or 50 items. The actual price for each of 160 items will be lower, but can't be displayed right now.)
+
+The metal enclosure parts are pleasingly cheap to manufacture in batches of 160, but dauntingly expensive if I order just 1 or 5 pieces. For plastic parts, prices per item are basically constant, which makes it easier to do iterative prototypes.
+
 ## 2024-07-22 - More hardware testing
 The day before, I didn't get out any light from the single LED I had soldered on. After some more experiments, I'm very sure that there is no design error in the PCB, just an assembly problem. It looks as if some LEDs have too little solder and don't make contact at all, one might have too much so there's something shorted, but the rest works just fine.
 
