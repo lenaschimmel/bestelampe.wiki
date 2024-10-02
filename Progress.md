@@ -3,7 +3,7 @@ Here I try to document how the project is going along, because not everything th
 ## 2024-10-01 - Progressive improvements and upcoming reviews
 I've worked continuously on improving the [five PCBs](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl) and a dozen enclosure parts (not yet online).
 
-For the PCBs, it has mostly been micro-optimizations of traces to improve return current loops and thus EMI/EMV. Especially the [Controller module](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl/controller) changed a lot, so that it will support a larger number of ("Feather") microcontrollers, and many kinds of presence sensors.
+For the PCBs, it has mostly been micro-optimizations of traces to improve return current loops and thus EMI/EMV. But the [Controller module](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl/controller) changed a lot, so that it will support a larger number of ("Feather") microcontrollers, and many kinds of presence sensors.
 
 All five PCBs are now ready for an external review that will commence soon. As a preparation for this, they have been moved into the [hardware/abl](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl) directory, named more consistently, and their README files have been improved a lot (or created from scratch, in most cases). The schematics have also been cleaned up.
 
@@ -13,9 +13,11 @@ I've also ordered a few hardware components:
    - A [RP2350](https://www.adafruit.com/product/6000) to have an alternative without any Wireless protocols
  - Two new kinds of presence sensor (so I have 5 different ones in total)
 
-Since the enclosure source files are not yet ready to be published, here's a current WIP picture of it:
+Since the enclosure source files are not yet ready to be published, here's a current WIP picture of it (artistic X-ray vision to show the outside and the inside at the same time):
 
 ![CAD rendering of the lamp enclosure, with semi-transparent elements](https://github.com/lenaschimmel/bestelampe/blob/main/assets/enclosure_semi.jpg)
+
+The work on the enclosure should have been focused on the parts at the back, so that I can order them and work on the front while I wait for the production and delivery. But it turned out that all enclosure parts depend on each other, so that I had to work on them in parallel. So there is still no single part that is 100% ready pro production, but overall there's a lot of progress. 
 
 ## 2024-09-23 - Busy days and weeks
 There have not been many updates to the PCBs and software for a while, as I have been working on the enclosure of the ABL (outdoor version of the lamp). In the past week, enclosure and PCBs have been refined in close alignment, to make sure that everything fits.
