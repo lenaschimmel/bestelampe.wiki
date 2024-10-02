@@ -1,5 +1,22 @@
 Here I try to document how the project is going along, because not everything that happens is transparent via the commit log. Newest entries are always on top.
 
+## 2024-10-01 - Progressive improvements and upcoming reviews
+I've worked continuously on improving the [five PCBs](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl) and a dozen enclosure parts (not yet online).
+
+For the PCBs, it has mostly been micro-optimizations of traces to improve return current loops and thus EMI/EMV. Especially the [Controller module](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl/controller) changed a lot, so that it will support a larger number of ("Feather") microcontrollers, and many kinds of presence sensors.
+
+All five PCBs are now ready for an external review that will commence soon. As a preparation for this, they have been moved into the [hardware/abl](https://github.com/lenaschimmel/bestelampe/tree/main/hardware/abl) directory, named more consistently, and their README files have been improved a lot (or created from scratch, in most cases). The schematics have also been cleaned up.
+
+I've also ordered a few hardware components: 
+ - Four kinds of Feather
+   - 3 different ESP32-C6
+   - A [RP2350](https://www.adafruit.com/product/6000) to have an alternative without any Wireless protocols
+ - Two new kinds of presence sensor (so I have 5 different ones in total)
+
+Since the enclosure source files are not yet ready to be published, here's a current WIP picture of it:
+
+![CAD rendering of the lamp enclosure, with semi-transparent elements](https://github.com/lenaschimmel/bestelampe/blob/main/assets/enclosure_semi.jpg)
+
 ## 2024-09-23 - Busy days and weeks
 There have not been many updates to the PCBs and software for a while, as I have been working on the enclosure of the ABL (outdoor version of the lamp). In the past week, enclosure and PCBs have been refined in close alignment, to make sure that everything fits.
 
