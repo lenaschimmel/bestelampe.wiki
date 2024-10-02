@@ -17,7 +17,11 @@ Since the enclosure source files are not yet ready to be published, here's a cur
 
 ![CAD rendering of the lamp enclosure, with semi-transparent elements](https://github.com/lenaschimmel/bestelampe/blob/main/assets/enclosure_semi.jpg)
 
-The work on the enclosure should have been focused on the parts at the back, so that I can order them and work on the front while I wait for the production and delivery. But it turned out that all enclosure parts depend on each other, so that I had to work on them in parallel. So there is still no single part that is 100% ready pro production, but overall there's a lot of progress. 
+The work on the enclosure should have been focused on the parts at the back, so that I can order them and work on the front while I wait for the production and delivery. But it turned out that all enclosure parts depend on each other, so that I had to work on them in parallel. So there is still no single part that is 100% ready pro production, but overall there's a lot of progress.
+
+And I realize I did not yet show an image of the new LED Board E! The LEDs are the small grey cubes on the center of the long side. The other components have been spread to the sides to better distribute the heat, and to fit the available space in the enclosure.
+
+![module_e_render](https://github.com/user-attachments/assets/2ec3812c-0716-49ce-b687-0d4fe5464e3e)
 
 ## 2024-09-23 - Busy days and weeks
 There have not been many updates to the PCBs and software for a while, as I have been working on the enclosure of the ABL (outdoor version of the lamp). In the past week, enclosure and PCBs have been refined in close alignment, to make sure that everything fits.
